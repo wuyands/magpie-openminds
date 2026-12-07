@@ -1,0 +1,18 @@
+{
+  "name": "magpie-openminds",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenMinds 每日自动领取、余额展示和登录令牌续期的 Magpie 插件",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": ["index.mjs", "src/", "README.md"],
+  "scripts": {
+    "check": "node --check index.mjs && node --check src/client.mjs",
+    "test": "node test/plugin.test.mjs",
+    "test:host": "node scripts/host-smoke.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "repository": { "type": "git", "url": "git+https://github.com/wuyands/magpie-openminds.git" },
+  "license": "UNLICENSED"
+}
